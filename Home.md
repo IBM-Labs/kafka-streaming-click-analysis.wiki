@@ -12,7 +12,6 @@ Cognitive
 
 # Introduction
 
-Built for anyone using data to create Jupyter notebooks and other artifacts, this journey will show the power of the open-source helper library PixieDust. With PixieDust hosted on IBM Data Science Experience, a developer or other user can quickly create charts, graphs, and tables without complex code, in an interactive and dynamic manner. In addition, PixieApps are used to embed UI elements directly in the Jupyter Notebook. Given an open-source data provider like the [City of San Francisco DataSF Open Data](https://datasf.org/opendata/), PixieDust and IBM's Data Science Experience can empower the user to analyze and share data visualizations and notebooks.
 
 # Author
 by [Prashant Sharma](https://github.com/ScrapCodes)
@@ -36,7 +35,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![](architecture.png)
+![](doc/source/images/architecture.png)
 
 1. User connects with Apache Kafka service and sets up a running instance of a clickstream.
 2. Run a Jupyter Notebook in IBM's Data Science Experience that interacts with the underlying Apack Spark service. Alternatively, this can be done locally by running the Spark Shell.
