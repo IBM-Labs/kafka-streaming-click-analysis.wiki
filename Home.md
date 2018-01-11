@@ -8,7 +8,7 @@ Use Apache Spark and Apache Kafka to demonstrate how to detect real-time trendin
 
 # Offering Type
 
-Cognitive
+Cognitive and Data Analytics
 
 # Introduction
 
