@@ -4,7 +4,7 @@ Clickstream analysis using Apache Spark and Apache Kafka
 
 # Short Description
 
-Use Apache Spark and Apache Kafka to demonstrate how to detect real-time trending topics on the Wikipedia web site. Apache Kafka will act as a message queue, and the Apache Spark structured streaming engine will be used to perform the analytics. 
+Demonstrate how to detect real-time trending topics on popular web sites by collecting data on user visits. 
 
 # Offering Type
 
@@ -12,9 +12,10 @@ Cognitive and Data Analytics
 
 # Introduction
 
+Clickstream analysis is the process of collecting, analyzing, and reporting about which web pages a user visits, and can offer useful information about the usage characteristics of a website. In this Code Pattern, we will utilize clickstream analysis to demonstrate how to detect real-time trending topics on the Wikipedia web site. 
 
 # Author
-by [Prashant Sharma](https://github.com/ScrapCodes)
+by [Prashant Sharma](https://github.com/ScrapCodes) and [Rich Hagarty](www.linkedin.com/in/rhagarty)
 
 # Code
 * https://github.com/IBM/kafka-streaming
@@ -26,6 +27,22 @@ N/A
 TBD
 
 # Overview
+
+Clickstream analysis is a is the process of collecting, analyzing, and reporting about which web pages a user visits, and can offer useful information about the usage characteristics of a website.
+
+Some popular use cases for clickstream analysis include:
+
+* A/B Testing - Statistically study how users of a web site are affected by changes from version A to B. Read more
+
+* Recommendation generation on shopping portals - Click patterns of users of a shopping portal website, indicate how a user was influenced into buying something. This information can be used as a recommendation generation for future such patterns of clicks.
+
+* Targeted advertisement - Similar to recommendation generation, but tracking user clicks across websites and using that information to target advertisement in real-time and more accurately.
+
+* Trending topics - Clickstream can be used to study or report trending topics in real time. For a particular time quantum, display top items that gets the highest number of user clicks.
+
+In this Code Pattern, we will demonstrate how to detect real-time trending topics on the Wikipedia web site. To perform this task, Apache Kafka will be used as a message queue, and the Apache Spark structured streaming engine will be used to perform the analytics. This combination is well known for its usability, high throughput and low-latency characteristics.
+
+When you complete this Code Pattern, you will understand how to:
 
 When the reader has completed this journey, they will understand how to:
 * Use [Jupyter Notebooks](http://jupyter.org/) to load, visualize, and analyze data
