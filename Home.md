@@ -35,7 +35,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![](doc/source/images/architecture.png)
+![](https://github.com/IBM/kafka-streaming/blob/master/doc/source/images/architecture.png)
 
 1. User connects with Apache Kafka service and sets up a running instance of a clickstream.
 2. Run a Jupyter Notebook in IBM's Data Science Experience that interacts with the underlying Apack Spark service. Alternatively, this can be done locally by running the Spark Shell.
